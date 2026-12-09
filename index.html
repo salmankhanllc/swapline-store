@@ -9,6 +9,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SWAPLINE — Swap The Top. Swap The Bottom." />
 <meta property="og:description" content="A clothing-swap streetwear store. Mix tops and bottoms independently and watch the total price update live." />
+<meta property="og:url" content="https://salmankhanllc.github.io/swapline-store/">
+<meta property="og:image" content="https://salmankhanllc.github.io/swapline-store/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SWAPLINE — Swap The Top. Swap The Bottom.">
+<meta name="twitter:description" content="A clothing-swap streetwear store. Mix tops and bottoms independently and watch the total price update live.">
+<meta name="twitter:image" content="https://salmankhanllc.github.io/swapline-store/og-image.jpg">
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0d'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='900' fill='%23ff4d17' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
 <title>SWAPLINE — Swap The Top. Swap The Bottom.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -271,7 +278,7 @@
 .apx-fbtn.is-on{background:var(--apx-btn);color:var(--apx-btnink);border-color:var(--apx-btn)}
 .apx-card[hidden]{display:none}
 </style>
-<section class="apx" id="partner-picks" style="--apx-bg:#F2EFE9;--apx-card:#FFFFFF;--apx-ink:#0B0B0D;--apx-mut:#5A574F;--apx-acc:#FF4D17;--apx-line:#E0DCD2;--apx-btn:#FF4D17;--apx-btnink:#FFFFFF;--apx-head:"Anton","Archivo",sans-serif;--apx-body:"Archivo",system-ui,sans-serif">
+<section class="apx" id="partner-picks" style="--apx-bg:#F2EFE9;--apx-card:#FFFFFF;--apx-ink:#0B0B0D;--apx-mut:#5A574F;--apx-acc:#C23B11;--apx-line:#E0DCD2;--apx-btn:#C23B11;--apx-btnink:#FFFFFF;--apx-head:"Anton","Archivo",sans-serif;--apx-body:"Archivo",system-ui,sans-serif">
 <div class="apx-in">
 <p class="apx-kick">More to explore</p>
 <h2 class="apx-h">Partner Picks</h2>
@@ -511,6 +518,7 @@ var AFFILIATE_ID = "";
   <div class="flogo">SWAP<span>LINE</span></div>
   <p>Built by Salman Khan · Peshawar, Pakistan — see more of his work on the <a href="https://salmankhanllc.github.io/salman-khan-portfolio/">Salman Khan portfolio</a>.</p>
   <p class="credits">Photographs via Pexels: MART Production, Malcolm Garret, Monstera Production, Akem Moses, EVG Kowalievska and Wolrider YURTSEVEN. SWAPLINE is an original concept store by Salman Khan.</p>
+<p class="credits"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
 </footer>
 
 <script>
@@ -541,7 +549,7 @@ var AFFILIATE_ID = "";
       b.className = "thumb"; b.type = "button";
       b.setAttribute("aria-label", "Wear " + p.name);
       var im = document.createElement("img");
-      im.src = p.img; im.alt = ""; im.loading = "lazy"; im.style.objectPosition = p.pos;
+      im.src = p.img; im.alt = p.alt || p.name; im.loading = "lazy"; im.style.objectPosition = p.pos;
       b.appendChild(im);
       b.addEventListener("click", function(){ onPick(idx); });
       mount.appendChild(b);
